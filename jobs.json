@@ -445,6 +445,31 @@
   "verified": false
  },
  {
+  "org": "National Council of Educational Research and Training",
+  "post": "DTP Operator",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2026-12-13",
+  "age_max": 45,
+  "age_cutoff": "2026-12-13",
+  "qual": [
+   "Diploma"
+  ],
+  "branch": [],
+  "domicile": null,
+  "min_exp": 0,
+  "vacancies": 19,
+  "note": null,
+  "syllabus": "Desktop Publishing tools, Adobe Creative Cloud (InDesign, Photoshop, Illustrator, CorelDraw), Equation Editors, MS Office Suite (Word, Excel, PowerPoint), English and Hindi/regional language typing",
+  "prep": "Practice document formatting, page layout, and typesetting using Adobe InDesign, Photoshop, and CorelDraw. Enhance typing speed and accuracy in English and Hindi, and familiarize yourself with equation editors and MS Office tools.",
+  "apply_url": null,
+  "pay": "Rs. 35,000 per month",
+  "selection": "Document screening and walk-in skill test",
+  "link": "https://www.freejobalert.com/articles/ncert-dtp-operator-recruitment-2026-3086032",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
   "org": "Lady Hardinge Medical College",
   "post": "Junior Resident",
   "type": "Govt",
@@ -1113,6 +1138,31 @@
   "verified": false
  },
  {
+  "org": "Bihar Agricultural University, Sabour",
+  "post": "Young Professional (YP)-I",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2026-12-19",
+  "age_max": null,
+  "age_cutoff": null,
+  "qual": null,
+  "branch": [
+   "agriculture"
+  ],
+  "domicile": null,
+  "min_exp": 0,
+  "vacancies": 1,
+  "note": "Contractual/project-based for at least 6 months; apply via email",
+  "syllabus": "Fundamentals of agriculture and allied subjects, agronomy, crop production, extension methodologies, soil science, and field research practices",
+  "prep": "Review core concepts of agriculture, crop management, and field research techniques. Prepare for practical interview questions regarding field trials, data collection, and extension work.",
+  "apply_url": null,
+  "pay": "Rs. 30,000 per month consolidated",
+  "selection": "Interview",
+  "link": "https://www.freejobalert.com/articles/bau-sabour-young-professional-yp-i-recruitment-2026-3090079",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
   "org": "Office of the District Medical & Health Officer, Annamayya District",
   "post": "ASHA Worker",
   "type": "Govt",
@@ -1296,6 +1346,32 @@
   "link": "https://www.freejobalert.com/articles/nii-research-associate-i-ii-iii-recruitment-2026-3089200",
   "source": "https://www.freejobalert.com/latest-notifications/",
   "verified": false
+ },
+ {
+  "org": "Telecom Regulatory Authority of India",
+  "post": "Consultant (Official Language)",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2026-12-24",
+  "age_max": 64,
+  "age_cutoff": "2026-12-04",
+  "qual": null,
+  "branch": [
+   "hindi"
+  ],
+  "domicile": null,
+  "min_exp": 3,
+  "vacancies": 1,
+  "note": "Engagement of retired government servants on contract basis for 1 year (extendable up to 4 years)",
+  "syllabus": null,
+  "prep": null,
+  "apply_url": "https://vacancies.trai.gov.in",
+  "pay": "As per GoI DoE OM guidelines (Last basic pay minus pension / DoT norms)",
+  "selection": "Scrutiny of application and relevant experience",
+  "link": "https://trai.gov.in/sites/default/files/2026-12/Vacancy_04122026.pdf",
+  "info_link": "https://www.freejobalert.com/articles/trai-consultant-hindi-translator-recruitment-2026-3087876",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": true
  },
  {
   "org": "IFFCO",
@@ -1770,6 +1846,35 @@
   "pay": "60,000-80,400 (without HRA)",
   "selection": "Shortlisting + Interview",
   "link": "https://www.freejobalert.com/articles/iit-bhilai-project-research-scientist-ii-non-medical-recruitment-2026-3089698",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "Department of Sports, Ministry of Youth Affairs & Sports",
+  "post": "Deputy Director (IT)",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-03",
+  "age_max": 56,
+  "age_cutoff": "2027-01-03",
+  "qual": [
+   "B.Tech"
+  ],
+  "branch": [
+   "information technology",
+   "computer science",
+   "computer engineering"
+  ],
+  "domicile": null,
+  "min_exp": null,
+  "vacancies": 1,
+  "note": "Recruitment on deputation basis for serving government officers",
+  "syllabus": "Information technology management, computer networks, database management systems, cyber security, IT infrastructure, software development, e-governance systems",
+  "prep": "Review core concepts of enterprise IT infrastructure, database management, and network security. Prepare documentation detailing IT projects handled and administrative experience in parent cadre.",
+  "apply_url": "https://sports.yas.gov.in",
+  "pay": "Level-11 (Rs. 67700-208700)",
+  "selection": "Deputation assessment / scrutiny of service records",
+  "link": "https://www.freejobalert.com/articles/nst-recruitment-2027-assistant-stenographer-3087782",
   "source": "https://www.freejobalert.com/latest-notifications/",
   "verified": false
  },
