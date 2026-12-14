@@ -2278,6 +2278,29 @@
   "verified": false
  },
  {
+  "org": "National Crime Records Bureau",
+  "post": "Joint Assistant Director",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-01",
+  "age_max": 56,
+  "age_cutoff": "2027-01-01",
+  "qual": null,
+  "branch": [],
+  "domicile": null,
+  "min_exp": 5,
+  "vacancies": 1,
+  "note": "Deputation basis; for serving Central/State/UT government officers",
+  "syllabus": null,
+  "prep": null,
+  "apply_url": "https://ncrb.gov.in",
+  "pay": "Level-11 of Pay Matrix (Pre-revised PB-3 Rs. 15600-39100 plus Grade Pay Rs. 6600)",
+  "selection": "Assessment of bio-data and documents by Selection Committee",
+  "link": "https://www.freejobalert.com/articles/ncrb-joint-assistant-director-recruitment-2027-3086212",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
   "org": "RailTel Corporation of India Ltd",
   "post": "Technical Consultant (E3 Level) for IT Infrastructure & Network Operations",
   "type": "PSU",
@@ -2750,6 +2773,33 @@
   "info_link": "https://www.freejobalert.com/articles/sainik-school-kapurthala-recruitment-2027-ldc-tgt-3087912",
   "source": "https://www.freejobalert.com/latest-notifications/",
   "verified": true
+ },
+ {
+  "org": "Bihar Industrial Area Development Authority (BIADA)",
+  "post": "General Manager & Deputy General Manager",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-13",
+  "age_max": 52,
+  "age_cutoff": "2026-11-30",
+  "qual": [
+   "B.Tech"
+  ],
+  "branch": [
+   "electrical"
+  ],
+  "domicile": null,
+  "min_exp": 10,
+  "vacancies": 14,
+  "note": null,
+  "syllabus": "Domain-specific technical subjects, industrial infrastructure development, project management, regulatory compliance, planning, leadership, and general management",
+  "prep": "Review relevant domain experience, industrial infrastructure development policies, and DPR assessment. Prepare for leadership-focused technical and management interviews.",
+  "apply_url": "https://biada1.bihar.gov.in",
+  "pay": "Rs. 1,04,173 - Rs. 1,43,444 per month",
+  "selection": "Shortlisting + written examination / interview",
+  "link": "https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
  },
  {
   "org": "Krishi Upaj Mandi Samiti Sakti",
