@@ -1947,6 +1947,37 @@
   "verified": true
  },
  {
+  "org": "IIT Goa",
+  "post": "ANRF Junior Research Fellow",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2026-12-24",
+  "age_max": null,
+  "age_cutoff": null,
+  "qual": [
+   "B.Tech"
+  ],
+  "branch": [
+   "electronics and communication",
+   "electrical",
+   "instrumentation",
+   "biotechnology",
+   "electronics"
+  ],
+  "domicile": null,
+  "min_exp": 0,
+  "vacancies": 1,
+  "note": "Valid GATE score required; project-based temporary position",
+  "syllabus": "Sensors and Transducers, IoT Architecture, Microfabrication Techniques, Electrochemistry, Materials Science, Embedded Systems, Basic Electronics",
+  "prep": "Brush up on fundamental concepts of biosensors, microfabrication, and embedded IoT systems. Review core engineering subjects from the GATE syllabus and be prepared to discuss project-relevant material fundamentals.",
+  "apply_url": "https://iitgoa.ac.in/project-position/",
+  "pay": "Rs. 37,000 per month + HRA",
+  "selection": "Shortlisting + Interview",
+  "link": "https://www.freejobalert.com/articles/iit-goa-anrf-junior-research-fellow-recruitment-2026-3089078",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
   "org": "IFFCO",
   "post": "Management Trainee (F&A)",
   "type": "PSU",
@@ -3359,6 +3390,31 @@
   "pay": null,
   "selection": "Written test and interview",
   "link": "https://www.freejobalert.com/articles/jalgaon-district-police-patil-recruitment-2026-3092234",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "Office of the District Magistrate, Bhuj-Kutch",
+  "post": "Additional Public Prosecutor / Female Public Prosecutor",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-04",
+  "age_max": 60,
+  "age_cutoff": null,
+  "qual": [],
+  "branch": [
+   "law"
+  ],
+  "domicile": null,
+  "min_exp": 7,
+  "vacancies": 12,
+  "note": null,
+  "syllabus": "Code of Criminal Procedure (CrPC / BNSS), Indian Penal Code (IPC / BNS), Indian Evidence Act (BSA), Protection of Children from Sexual Offences (POCSO) Act, Gujarat Court Rules, and criminal trial procedure",
+  "prep": "Review major criminal laws, recent landmark judgments, and trial court procedures. Focus on evidence handling, drafting charges, examination of witnesses, and provisions of the POCSO Act.",
+  "apply_url": "https://kutch.gujarat.gov.in",
+  "pay": "Fees and other allowances as per the Gujarat Prosecuting Officers Rules, 2026",
+  "selection": "Interview",
+  "link": "https://www.freejobalert.com/articles/district-magistrate-kutch-recruitment-2026-additional-public-3092236",
   "source": "https://www.freejobalert.com/latest-notifications/",
   "verified": false
  },
