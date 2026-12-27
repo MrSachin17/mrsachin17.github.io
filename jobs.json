@@ -3219,6 +3219,31 @@
   "verified": false
  },
  {
+  "org": "Indian Institute of Corporate Affairs",
+  "post": "Consultant (Procurement Assistant)",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-01",
+  "age_max": 63,
+  "age_cutoff": "2027-01-01",
+  "qual": [
+   "B.Tech"
+  ],
+  "branch": [],
+  "domicile": null,
+  "min_exp": 2,
+  "vacancies": 1,
+  "note": null,
+  "syllabus": "General Financial Rules (GFR 2017), Government e-Marketplace (GeM) procurement rules and operations, CPPP, drafting tender documents (EoI/RFP/NIQ), bid evaluation, contract administration, MS Office proficiency",
+  "prep": "Review General Financial Rules (GFR) with special focus on procurement of goods and services. Understand practical workflows on the GeM portal and CPPP for bidding, vendor evaluation, and PO generation. Prepare for interview questions on tender drafting, contract management, and inventory records.",
+  "apply_url": "https://forms.gle/HyJmqqymtBxWHWKa9",
+  "pay": "Rs. 40,000/- monthly consolidated remuneration",
+  "selection": null,
+  "link": "https://www.freejobalert.com/articles/iica-consultant-recruitment-2026-3091465",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
   "org": "Bhaskaracharya College of Applied Sciences",
   "post": "Guest Faculty (Physical Education)",
   "type": "Govt",
@@ -4306,6 +4331,118 @@
   "pay": "Rs. 33,000 per month consolidated",
   "selection": "Written test, skill test / class demonstration, and interview",
   "link": "https://www.freejobalert.com/articles/sainik-school-amethi-recruitment-2026-tgt-pem-pti-cum-matron-3092177",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "APCRDA",
+  "post": "Principal Planner",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-09",
+  "age_max": 44,
+  "age_cutoff": null,
+  "qual": [
+   "M.Tech"
+  ],
+  "branch": [
+   "civil",
+   "planning"
+  ],
+  "domicile": null,
+  "min_exp": 12,
+  "vacancies": 1,
+  "note": "Contract basis (2 years)",
+  "syllabus": "Urban and regional planning, infrastructure planning, DPR review, BIM and common data environments, contract management, urban transport and drainage systems",
+  "prep": "Focus on large-scale infrastructure planning frameworks and major DPR evaluation. Review BIM coordination protocols and standards like ISO 19650.",
+  "apply_url": "https://crda.ap.gov.in",
+  "pay": "\u20b92,50,000 per month",
+  "selection": "Screening + practical / interview",
+  "link": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "APCRDA",
+  "post": "Senior Planner",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-09",
+  "age_max": 44,
+  "age_cutoff": null,
+  "qual": [
+   "M.Tech"
+  ],
+  "branch": [
+   "civil",
+   "planning"
+  ],
+  "domicile": null,
+  "min_exp": 10,
+  "vacancies": 1,
+  "note": "Contract basis (2 years)",
+  "syllabus": "Information management, BIM coordination, ISO 19650 standards, CDE implementation, multi-utility corridor planning, DPR review",
+  "prep": "Brush up on BIM standards, information management workflows, and CDE administration. Prepare for practical case studies in multi-package infrastructure coordination.",
+  "apply_url": "https://crda.ap.gov.in",
+  "pay": "\u20b92,00,000 per month",
+  "selection": "Screening + practical / interview",
+  "link": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "APCRDA",
+  "post": "Associate Planner",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-09",
+  "age_max": 44,
+  "age_cutoff": null,
+  "qual": [
+   "M.Tech"
+  ],
+  "branch": [
+   "civil",
+   "planning"
+  ],
+  "domicile": null,
+  "min_exp": 5,
+  "vacancies": 4,
+  "note": "Contract basis (1 year, renewable)",
+  "syllabus": "Domain-specific design checks: structural design (IRC 6/112), road geometric design, 2D flood modelling (CPHEEO manuals), BIM clash detection (Revit/Navisworks), MEP coordination",
+  "prep": "Strengthen domain software skills including Civil 3D, Revit, Navisworks, or hydraulic modelling tools. Review relevant IRC, NBC, and CPHEEO design codes.",
+  "apply_url": "https://crda.ap.gov.in",
+  "pay": "\u20b91,50,000 per month",
+  "selection": "Screening + practical / interview",
+  "link": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
+  "source": "https://www.freejobalert.com/latest-notifications/",
+  "verified": false
+ },
+ {
+  "org": "APCRDA",
+  "post": "Assistant Planner",
+  "type": "Govt",
+  "status": "open",
+  "last_date": "2027-01-09",
+  "age_max": 44,
+  "age_cutoff": null,
+  "qual": [
+   "M.Tech"
+  ],
+  "branch": [
+   "civil",
+   "planning"
+  ],
+  "domicile": null,
+  "min_exp": 2,
+  "vacancies": 4,
+  "note": "Contract basis (1 year, renewable)",
+  "syllabus": "Drone and LiDAR survey, point-cloud processing, enterprise GIS, utility data models, document control systems, CDE administration, Power BI",
+  "prep": "Practice GIS workflows, CAD/GIS integration, and point-cloud data handling. Gain familiarity with engineering document management systems and reporting dashboards.",
+  "apply_url": "https://crda.ap.gov.in",
+  "pay": "\u20b91,00,000 per month",
+  "selection": "Screening + practical / interview",
+  "link": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
   "source": "https://www.freejobalert.com/latest-notifications/",
   "verified": false
  },
